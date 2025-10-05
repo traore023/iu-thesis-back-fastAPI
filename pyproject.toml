@@ -1,0 +1,20 @@
+[project]
+name = "tumor-ensemble"
+version = "0.1.0"
+description = "YOLO ensemble FastAPI service"
+requires-python = ">=3.10"
+dependencies = [
+  "fastapi>=0.111.0",
+  "uvicorn[standard]>=0.30.0",
+  "ultralytics>=8.2.0",
+  "torch>=2.1.0",
+  "pillow>=10.0.0",
+  "numpy>=1.24.0",
+  "pydantic>=2.7.0",
+  "python-multipart>=0.0.8",
+  "python-dotenv>=1.0.1",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
